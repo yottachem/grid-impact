@@ -9,7 +9,7 @@ Save this plan as `projects/grid-impact/inception-plan.md` in EA. Create `projec
 Josh wants to collect national energy data regularly, overlay existing and proposed data centers, and quantify how the added grid load affects local residents, then publish the results and later accept crowdsourced bill data.
 
 Decisions made (2026-10-05):
-- **Purpose:** portfolio / job-search piece. It should read as a well-run data product (PRD, sources, methods, shipped site), scoped to an MVP in about 6 weeks.
+- **Purpose:** portfolio piece. It should read as a well-run data product (PRD, sources, methods, shipped site), scoped to an MVP in about 6 weeks.
 - **Scope:** national from day 1, built on monthly/annual utility- and county-level data, with 2 to 3 deep-dive case studies for depth.
 - **Location:** a standalone git repo at `~/code/grid-impact` (outside iCloud). EA tracks it from `projects/grid-impact/README.md`.
 - **Budget:** free and open data only, free-tier hosting.
@@ -138,7 +138,6 @@ County is the common join unit:
 - Append to `decisions/log.md`: project scope (portfolio, national, free data, standalone repo).
 - Add a note to `notes/backlog.md` under the right section for Phase 4 crowdsourcing and the rate case curation.
 - Research notes on sources go to a vault. Confirm with Josh first (likely Prod Development).
-- Tie into the job search: mention it in `projects/job-search/` talking points once the site ships.
 
 ## Verification
 
