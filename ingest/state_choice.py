@@ -47,7 +47,9 @@ def illinois() -> list[bool]:
 
 def pennsylvania() -> list[bool]:
     page = http_get("https://www.papowerswitch.com/", headers=UA).text
-    links = re.findall(r'href="([^"]*paps_numbers(\d{6})\.pdf)"', page)
+    # The file name is paps_numbers<MMDDYY>.pdf, sometimes with a revision suffix (paps_numbers113026v2.pdf,
+    # 2026-12-15); the snapshot name drops it, and an unchanged file is not stored twice.
+    links = re.findall(r'href="([^"]*paps_numbers(\d{6})[^"/]*\.pdf)"', page)
     if not links:
         raise ValueError("PAPowerSwitch home page: statistics PDF link not found (layout changed?)")
     href, mmddyy = links[0]
